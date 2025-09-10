@@ -1,0 +1,53 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "location": {
+            "value": "southeastasia"
+        },
+        "resourceGroup": {
+            "value": "1"
+        },
+        "azureFirewallName": {
+            "value": "azurefirewall"
+        },
+        "azureFirewallTier": {
+            "value": "Standard"
+        },
+        "vnetName": {
+            "value": "VNET-1"
+        },
+        "vnetAddressSpace": {
+            "value": "172.20.0.0/16"
+        },
+        "vnetAddressSpaceV6": {
+            "value": ""
+        },
+        "subnetAddressSpace": {
+            "value": "172.20.0.0/24"
+        },
+        "subnetAddressSpaceV6": {
+            "value": ""
+        },
+        "zones": {
+            "value": [
+                "1",
+                "2",
+                "3"
+            ]
+        },
+        "publicIpAddressName": {
+            "value": "IP_public_for_FW"
+        },
+        "publicIpZones": {
+            "value": [
+                "1",
+                "2",
+                "3"
+            ]
+        },
+        "publicIpV6AddressName": {
+            "value": "IpV6Conf"
+        }
+    }
+}
